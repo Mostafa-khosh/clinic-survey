@@ -108,7 +108,7 @@ button:disabled{opacity:.35;cursor:default}
 <script>
 document.documentElement.className+=' js';
 (function(){
-var S={"start": "Start", "next": "Next", "finish": "Finish and submit", "agree": "To start, please confirm that you agree.", "req": "Please answer the required question.", "copied": "Answers copied; paste them into a message.", "nocopy": "Copy failed; use send or save.", "saved": "File saved.", "sent": "The file is ready to send.", "title": "AI-native clinical service survey answers", "why": "   Reason: "};var RELAY="";var fa=document.documentElement.lang==='fa';var KEY='aincs-survey-v3';
+var S={"start": "Start", "next": "Next", "finish": "Finish and submit", "agree": "To start, please confirm that you agree.", "req": "Please answer the required question.", "copied": "Answers copied; paste them into a message.", "nocopy": "Copy failed; use send or save.", "saved": "File saved.", "sent": "The file is ready to send.", "title": "AI-native clinical service survey answers", "why": "   Reason: "};var RELAY="https://clinic-survey-relay.survey-relay.workers.dev";var fa=document.documentElement.lang==='fa';var KEY='aincs-survey-v3';
 var steps=[].slice.call(document.querySelectorAll('.step'));var i=0;var form=document.getElementById('f');
 var back=document.getElementById('back'),next=document.getElementById('next'),err=document.getElementById('err');
 var lastFile=null,lastText='';
